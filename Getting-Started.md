@@ -3,7 +3,7 @@
 Basically, the way the system works is you have a set of canvas to work on. Each guild has its own set and you can do a bunch of stuff with it like putting actions and connecting them together
 
 There are two types of canvas in a guild:
- - Main: There can only be one of these in the system. This is the actual board where you will define what the bot does. In this board you can place [Global event nodes](GlobalEvents)
+ - Main: There can only be one of these in the system. This is the actual board where you will define what the bot does. In this board you can place [Global event nodes](Global-Events)
  - Custom: These boards can be used to create behaviors that you can then use in other boards as custom action nodes. In these boards you cannot place global event nodes, but you can put [Pipeline nodes](Pipelines)
 
 # Seems like I have to log in...
@@ -12,7 +12,7 @@ Yes!! But worry not, No one will make you create a new account so you have to sa
 
 # Sooo... How do I get the bot to do things?
 
-Basically, Discord has a set of events that are triggered by things like someone sending a message or leaving a server. These events are represented as [Global Event Nodes](GlobalEvents). These global events have two outputs (colored arrows), if you click and drag one of them you'll see a line appears. This is how you connect things. Every node will have inputs and outputs, and the way you program things is by connecting them.
+Basically, Discord has a set of events that are triggered by things like someone sending a message or leaving a server. These events are represented as [Global Event Nodes](Global-Events). These global events have two outputs (colored arrows), if you click and drag one of them you'll see a line appears. This is how you connect things. Every node will have inputs and outputs, and the way you program things is by connecting them.
 
 As a quick overview, the event outputs (gray arrows) are the ones deciding what happens in the program. That is, the gray arrow in the event node can be connected to an action. This means when the event is triggered that action will be executed. Action event outputs woirk the same way. The name of the event output helps you get an idea on when that arrow is going to execute the connection it has (for example if an action compares two numbers, the event output called "equal" will be triggered when the two numbers are equal).
 
