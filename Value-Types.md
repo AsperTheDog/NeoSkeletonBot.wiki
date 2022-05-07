@@ -1,5 +1,7 @@
 Value nodes can carry different types of information. In here a brief explanation of how each one is handled is provided.
 
+# Value list
+
 ## Number
 
 This one is pretty simple, the number value type can store numbers. These numbers can be of any size, positive, negative, decimal... There is a limit of around 10 decimals of precision but the size of the number itself is as big as your computer can handle (which is a lot, actually)
@@ -61,7 +63,7 @@ This type can only store two possible values: True or False. This is the most ba
  - It can't have initial value
  - You can use it in non constant variables
 
-# Datetime
+## Datetime
 
 This type will just hold a moment in time in the form of a pair of a date and a time. You can do a bunch of fancy stuff with this like determine when something has to be executed or look when something happened. Pretty cool huh?
 
