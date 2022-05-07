@@ -18,4 +18,4 @@ As a quick overview, the event outputs (gray arrows) are the ones deciding what 
 
 Value outputs help you decide what data to pass the actions. For example if you have an action that has a numeric output (blue arrow) then that action will output a specific number when executed. Thus, the numberic input you connect it to will receive that number.
 
-That's the gist of it. You can look up things like [variable nodes](Variables) to make your work easier or [pipelines](Pipelines) to see how things work in custom action boards.
+That's the gist of it. You can look up things like [variable nodes](Nodes#variables) to make your work easier or [pipelines](Nodes#pipelines) to see how things work in custom action boards.
