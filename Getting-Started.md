@@ -12,7 +12,7 @@ Yes!! But worry not, No one will make you create a new account so you have to sa
 
 # Sooo... How do I get the bot to do things?
 
-Basically, Discord has a set of events that are triggered by things like someone sending a message or leaving a server. These events are represented as [Global Event Nodes](Nodes#global-events). These global events have two outputs (colored arrows), if you click and drag one of them you'll see a line appears. This is how you connect things. Every node will have inputs and outputs, and the way you program things is by connecting them.
+Okay, here's the thing. Discord has a set of events that are triggered by things like someone sending a message or leaving a server. These events are represented as [Global Event Nodes](Nodes#global-events). These global events have two outputs (colored arrows), if you click and drag one of them you'll see a line appears. This is how you connect things. Every node will have inputs and outputs, and the way you program things is by connecting them.
 
 As a quick overview, the event outputs (gray arrows) are the ones deciding what happens in the program. That is, the gray arrow in the event node can be connected to an action. This means when the event is triggered that action will be executed. Action event outputs woirk the same way. The name of the event output helps you get an idea on when that arrow is going to execute the connection it has (for example if an action compares two numbers, the event output called "equal" will be triggered when the two numbers are equal).
 
