@@ -14,7 +14,7 @@ Let's start by understanding the interface.
 7. Select the guild to work on
 8. Logout
 9. Select if you want to create a new action node, a new variable node or a new event/pipeline node
-10. search actions
+10. Search actions
 11. The list of actions, clicking on one will display them
 12. Grab a node and drag it here to erase it
 13. This button will show you what each color represents
