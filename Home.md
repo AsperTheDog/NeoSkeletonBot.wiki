@@ -21,4 +21,4 @@ Let's start by understanding the interface.
 
 As it can be seen a lot of options seem to be available. Just look around this wiki to know how each one of them works!!
 
-[Get started](Getting Started)
+[Get started](GettingStarted)
