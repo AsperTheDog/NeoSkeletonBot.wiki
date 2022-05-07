@@ -2,7 +2,7 @@
 
 Global events represent the nodes that will start an execution whenever discord detects that the specified event has happened.
 
-Global events have an event output that will mark the beginning of the execution and a value output with the context of the event. This context is always a [structure](Structure-Value) and contains things relevant to the event. For example an event triggered when someone sends a message will attach as context properties of the message like what channel was it sent to, who sent it or what the content of the message is.
+Global events have an event output that will mark the beginning of the execution and a value output with the context of the event. This context is always a [structure](Value-Types#value-list#structure) and contains things relevant to the event. For example an event triggered when someone sends a message will attach as context properties of the message like what channel was it sent to, who sent it or what the content of the message is.
 
 Whenever an event is triggered the execution happens in isolation for each event node present in the board. This means that if you have three event nodes with the same event these will all be executed at the same time and independently from each other. This also means that the system does **not** have to wait for an event to finish executing for another to be triggered.
 
