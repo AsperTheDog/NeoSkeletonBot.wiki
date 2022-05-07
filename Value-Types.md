@@ -35,9 +35,10 @@ This is a special one. Basically this value represents a fixed set of options an
 
 This one is a complex type. Whenever the system has to give you several values in one single unit this type is used. The structure value type is composed of a group of variables connected to a "key". These variables han be of different types. 
 An example would be a structure value type that has
- - A number value with key "age"
- - A text value with key "first name"
- - A text value with key "last name"
+1. A number value with key "age"
+2. A text value with key "first name"
+3. A text value with key "last name"  
+
 In order to extract a field from a structure value the action **ExtractValue** must be used
 
  - Color: purple
