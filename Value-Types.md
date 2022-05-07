@@ -1,6 +1,8 @@
-Value nodes can carry different types of information. In here a brief explanation of how each one is handled is provided.
+Value nodes can carry different types of information. 
 
 # Value list
+
+In here a brief explanation of how each one is handled is provided.
 
 ## Number
 
