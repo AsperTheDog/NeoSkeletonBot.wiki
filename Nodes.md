@@ -63,8 +63,20 @@ These will act as "gateways" between the data they receive from outside and the 
 
 # Actions
 
+Actions are the essence of the program. They are what is actually executed and what defines the behavior of the program. The rest is just context for the actions. These are the stars of the show.
 
+Since they are so many and so varied each action has its own little page talking about what it does in detail in the page. Just look up any action in the list and hit the blue "?" button!!
+
+As an important general concept to take into account:
+ - Value inputs request their value at the moment of executions, so if the value is modified several times before the action is executed it will retrieve the last one
+ - Value outputs send the resulting value during an execution, so if an action A has a value input connected to the output of action B before action B has been executed, then the value retrieved will be the initial value of the [value type](Value-Types)
 
 # Variables
 
+Variable nodes store data for you and help you organize your program better. It also allows you to put constant values directly into the board (for example, if you just want the number 2 then you just put a constant with the value 2 and connect it to wherever you want that number).
 
+There are two main types of variable nodes: constants and non constants.
+
+Constant nodes don't have a variable name and won't sinchronize with any other variable node in the board.
+Non constant nodes require a variable name. Variable nodes that share the same name will act as one single variable. This means they will be in sync 
+ and share the same value throughout the execution, making it so that changes made to one node will be reflected on the connections to the other node.
