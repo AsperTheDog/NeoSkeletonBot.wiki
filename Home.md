@@ -25,7 +25,7 @@ As it can be seen a lot of options seem to be available. Just look around this w
 
 # Random extra things to take into account
 
-Hovering over an input or an output will display its name. If you leave the mouse hovering for a second or two then then extra info will appear_ 
+Hovering over an input or an output will display its name. If you leave the mouse hovering for a second or two then then extra info will appear
  - For structures **The different fields alongside their valuetypes is displayed**
  - For other types the initial value that the input/output will have by default is displayed
 
