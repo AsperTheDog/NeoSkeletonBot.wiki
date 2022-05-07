@@ -22,3 +22,11 @@ Let's start by understanding the interface.
 As it can be seen a lot of options seem to be available. Just look around this wiki to know how each one of them works!!
 
 [Get started](Getting-Started)
+
+# Random extra things to take into account
+
+Hovering over an input or an output will display its name. If you leave the mouse hovering for a second or two then then extra info will appear_ 
+ - For structures **The different fields alongside their valuetypes is displayed**
+ - For other types the initial value that the input/output will have by default is displayed
+
+Custom actions must have exactly one event input pipeline node. Otherwise the system won't let you save
